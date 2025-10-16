@@ -1,2 +1,57 @@
-# Dashboard_RH_PowerBI
-Dashboard interativo para acompanhamento de indicadores do Departamento de RH, desenvolvido no Power BI. Inclui métricas como despesas por áreas, distribuição de funcionários por gênero, média salarial por filiais, faltas por departamento e muito mais.
+##  📊 Dashboard de Acompanhamento RH
+
+###### Descrição
+  Este projeto apresenta um **dashboard interativo** desenvolvido no **Power BI** para monitorar indicadores do Departamento de Recursos Humanos (RH). O objetivo é fornecer uma visão clara e dinâmica sobre despesas, distribuição de funcionários e métricas estratégicas.
+
+---
+
+### ✅ Objetivo do Projeto
+Facilitar a análise e tomada de decisão no setor de RH, permitindo acompanhar:
+- Despesas por áreas e filiais
+- Distribuição de funcionários por gênero
+- Média de idade por gênero
+- Média salarial por filiais
+- Total de faltas por departamento
+- Contratações e demissões
+- Salário por funcionário
+
+---
+
+### 🛠️ Tecnologias Utilizadas
+- **Power BI Desktop**
+- Base de dados simulada (CSV)
+
+---
+
+### 📷 Visual do Dashboard
+Dashboard RH
+
+---
+
+### 🚀 Como Utilizar
+1. Baixe o arquivo `.pbix` disponível neste repositório.
+2. Abra no **Power BI Desktop**.
+3. Explore os filtros interativos (nome, gênero, filial, contratações, demissões, faltas).
+
+---
+
+### 🔍 Principais Insights
+- Controle de gastos com salários por área e filial.
+- Identificação de padrões de faltas por departamento.
+- Comparação de média salarial entre filiais.
+- Distribuição de gênero e idade para políticas de diversidade.
+
+---
+
+### 📌 Benefícios para Projetos
+Este tipo de dashboard pode ser aplicado em:
+- Planejamento estratégico de RH.
+- Monitoramento de KPIs (turnover, absenteísmo, custos).
+- Apoio à gestão de pessoas e tomada de decisão baseada em dados.
+
+---
+
+#### 📎 Autor
+**Alessandro Silva Beserra**  
+[<img src='https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white' alt='Linkedin' height='30'>]([https://www.linkedin.com/in/alessandrosbeserra/)
+
