@@ -24,7 +24,7 @@ Facilitar a análise e tomada de decisão no setor de RH, permitindo acompanhar:
 ---
 
 ### 📷 Visual do Dashboard
-Dashboard RH
+<img width="880" height="493" alt="Image" src="https://github.com/user-attachments/assets/6caeb87e-28e6-49a2-98be-b4a768c216ae" />
 
 ---
 
